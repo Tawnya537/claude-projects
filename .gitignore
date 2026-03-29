@@ -1,0 +1,4 @@
+.DS_Store
+stock_screener/cache/
+__pycache__/
+*.pyc
